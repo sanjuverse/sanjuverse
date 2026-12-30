@@ -8,19 +8,15 @@
   <a href="https://github.com/sanjuverse?tab=repositories"><strong>Browse repositories ↗</strong></a>
 </p>
 
-I build Android apps, web interfaces, and connected devices. I especially like projects where a change in the physical world shows up on a phone, whether that’s a sensor reading, a camera frame, or a spoken cue.
+I’m Sanjay, a full-stack and IoT developer who loves building things that connect hardware, software, and design. I’m especially interested in how a phone can make sense of the world around it through sensors, cameras, and AI.
 
-## Selected projects
+## What I’m interested in
 
-### [STX OS ↗](https://github.com/sanjuverse/STx-ark-OSO)
-An Android home launcher built around two circular dials. I designed the home screen to put device information at a glance and added a floating AI assistant that stays within reach across apps.
-
-**Kotlin** · Android · Custom UI
-
-### VisionGuide
-A mobility assistant prototype for people with visual impairments. An ESP32-S3 measures obstacle distance, an ESP32-CAM captures the scene, and an Android phone turns visual context into short spoken directions.
-
-**ESP32-S3** · ESP32-CAM · Python · Android · Vision AI
+- **IoT and embedded systems** — I like connecting ESP32 boards, cameras, and ultrasonic sensors to Android apps and figuring out how to get useful data to the phone with less delay.
+- **Android and interface design** — I enjoy building custom launchers, experimenting with motion, and making controls easy to use at a glance.
+- **AI and accessibility** — I’m exploring computer vision and prompt engineering, especially how to turn a busy camera scene into a short, useful spoken cue.
+- **Full-stack development** — I like taking an idea from a Figma sketch to a working web or mobile app, including the APIs and databases behind it.
+- **3D and motion graphics** — I’m interested in bringing Blender, Unity, and After Effects into interactive experiences.
 
 ## What I work with
 
@@ -33,4 +29,4 @@ A mobility assistant prototype for people with visual impairments. An ESP32-S3 m
 | AI | Prompt engineering, vision models, AI-assisted development |
 | Creative tools | Blender, Unity, After Effects |
 
-I’m always happy to talk about Android launchers, accessible interfaces, or a sensor that’s giving you strange readings. [Get in touch](mailto:sanjayanand0509@gmail.com).
+Working on something with sensors, AI, or creative interfaces? [Let’s talk](mailto:sanjayanand0509@gmail.com).
