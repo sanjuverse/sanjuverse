@@ -12,19 +12,19 @@ I’m Sanjay, a full-stack and IoT developer who loves building things that conn
 
 ## What I’m interested in
 
-- **IoT and embedded systems** — I like connecting ESP32 boards, cameras, and ultrasonic sensors to Android apps and figuring out how to get useful data to the phone with less delay.
+- **IoT and embedded systems** — I’m interested in connecting sensors and servo motors to microcontrollers and building mobile interfaces for real-time monitoring and control.
 - **Android and interface design** — I enjoy building custom launchers, experimenting with motion, and making controls easy to use at a glance.
 - **AI and accessibility** — I’m exploring computer vision and prompt engineering, especially how to turn a busy camera scene into a short, useful spoken cue.
-- **Full-stack development** — I like taking an idea from a Figma sketch to a working web or mobile app, including the APIs and databases behind it.
+- **Full-stack development** — I enjoy building responsive, accessible interfaces and connecting them to APIs and databases.
 - **3D and motion graphics** — I’m interested in bringing Blender, Unity, and After Effects into interactive experiences.
 
 ## What I work with
 
 | Area | Tools and technologies |
 | :--- | :--- |
-| Mobile | Kotlin, Java, Android Studio, React Native, Expo |
-| IoT & computer vision | ESP32, ultrasonic sensors, OpenCV |
-| Web & design | HTML, CSS, Tailwind CSS, Bootstrap, Figma |
+| Mobile | Kotlin, Java, Android Studio, Flutter, React Native, Expo |
+| IoT & computer vision | ESP32, sensors, servo motors, OpenCV |
+| Web & design | HTML, CSS, Tailwind CSS, Bootstrap, responsive design, web accessibility |
 | Backend & data | Python, Flask, Supabase, Firebase, MongoDB |
 | AI | Prompt engineering, vision models, AI-assisted development |
 | Creative tools | Blender, Unity, After Effects |
