@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="./header.svg" width="100%" alt="Sanjay Anand — Full-stack, Android and IoT developer" />
-</p>
+# Sanjay Anand
+
+**Full-stack, Android & IoT developer**
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sanjay-anand-678420299/"><strong>LinkedIn</strong></a>　·　
@@ -8,7 +8,7 @@
   <a href="https://github.com/sanjuverse?tab=repositories"><strong>Browse repositories ↗</strong></a>
 </p>
 
-I’m Sanjay, a full-stack and IoT developer who loves building things that connect hardware, software, and design. I’m especially interested in how a phone can make sense of the world around it through sensors, cameras, and AI.
+I build apps that connect phones to sensors and cameras. I also develop games for mobile devices and Windows 11.
 
 ## What I’m interested in
 
@@ -16,7 +16,7 @@ I’m Sanjay, a full-stack and IoT developer who loves building things that conn
 - **Android and interface design** — I enjoy building custom launchers, experimenting with motion, and making controls easy to use at a glance.
 - **AI and accessibility** — I’m exploring computer vision and prompt engineering, especially how to turn a busy camera scene into a short, useful spoken cue.
 - **Full-stack development** — I enjoy building responsive, accessible interfaces and connecting them to APIs and databases.
-- **3D and motion graphics** — I’m interested in bringing Blender, Unity, and After Effects into interactive experiences.
+- **Game development and 3D art** — I model and animate in Blender, develop games for mobile and Windows 11 in Unity, and create visual effects in After Effects.
 
 ## What I work with
 
@@ -27,6 +27,8 @@ I’m Sanjay, a full-stack and IoT developer who loves building things that conn
 | Web & design | HTML, CSS, Tailwind CSS, Bootstrap, responsive design, web accessibility |
 | Backend & data | Python, Flask, Supabase, Firebase, MongoDB |
 | AI | Prompt engineering, vision models, AI-assisted development |
-| Creative tools | Blender, Unity, After Effects |
+| 3D modeling and animation | Blender |
+| Mobile and Windows 11 game development | Unity |
+| Visual effects (VFX) | Adobe After Effects |
 
 Working on something with sensors, AI, or creative interfaces? [Let’s talk](mailto:sanjayanand0509@gmail.com).
