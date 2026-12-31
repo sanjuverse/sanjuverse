@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sanjay-anand-678420299/"><strong>LinkedIn</strong></a>　·　
-  <a href="mailto:sanjayanand0509@gmail.com"><strong>Email me</strong></a>　·　
+  <a href="mailto:justreachsanjay@gmail.com"><strong>Email me</strong></a>　·　
   <a href="https://github.com/sanjuverse?tab=repositories"><strong>Browse repositories ↗</strong></a>
 </p>
 
@@ -31,4 +31,4 @@ I build apps that connect phones to sensors and cameras. I also develop games fo
 | Mobile and Windows 11 game development | Unity |
 | Visual effects (VFX) | Adobe After Effects |
 
-Working on something with sensors, AI, or creative interfaces? [Let’s talk](mailto:sanjayanand0509@gmail.com).
+Working on something with sensors, AI, or creative interfaces? [Let’s talk](mailto:justreachsanjay@gmail.com).
